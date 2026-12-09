@@ -1,0 +1,1568 @@
+[
+ {
+  "id": 1,
+  "waktu": "2026-12-03 10:08:42",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0001.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_100842_271.pdf"
+ },
+ {
+  "id": 2,
+  "waktu": "2026-12-03 10:08:47",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0002.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_100847_309.pdf"
+ },
+ {
+  "id": 3,
+  "waktu": "2026-12-03 10:12:13",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0003.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_101213_013.pdf"
+ },
+ {
+  "id": 4,
+  "waktu": "2026-12-03 10:12:13",
+  "jenis": "Motor",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0004.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_101213_015.pdf"
+ },
+ {
+  "id": 5,
+  "waktu": "2026-12-03 10:12:18",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0005.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_101218_078.pdf"
+ },
+ {
+  "id": 6,
+  "waktu": "2026-12-03 10:12:22",
+  "jenis": "Mobil",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0006.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_101222_464.pdf"
+ },
+ {
+  "id": 7,
+  "waktu": "2026-12-03 10:12:31",
+  "jenis": "Mobil",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0007.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_101231_638.pdf"
+ },
+ {
+  "id": 8,
+  "waktu": "2026-12-03 10:12:38",
+  "jenis": "Mobil",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0008.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_101238_632.pdf"
+ },
+ {
+  "id": 9,
+  "waktu": "2026-12-03 10:12:40",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0009.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_101240_370.pdf"
+ },
+ {
+  "id": 10,
+  "waktu": "2026-12-03 10:12:40",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0010.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_101240_631.pdf"
+ },
+ {
+  "id": 11,
+  "waktu": "2026-12-03 10:12:44",
+  "jenis": "Mobil",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0011.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_101244_935.pdf"
+ },
+ {
+  "id": 12,
+  "waktu": "2026-12-03 10:12:59",
+  "jenis": "Mobil",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0012.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_101259_474.pdf"
+ },
+ {
+  "id": 13,
+  "waktu": "2026-12-03 10:13:08",
+  "jenis": "Motor",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0013.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_101308_901.pdf"
+ },
+ {
+  "id": 14,
+  "waktu": "2026-12-03 10:13:51",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0014.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_101351_630.pdf"
+ },
+ {
+  "id": 15,
+  "waktu": "2026-12-03 10:13:51",
+  "jenis": "Motor",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0015.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_101351_627.pdf"
+ },
+ {
+  "id": 16,
+  "waktu": "2026-12-03 10:15:34",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0016.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_101534_618.pdf"
+ },
+ {
+  "id": 17,
+  "waktu": "2026-12-03 10:15:34",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0017.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_101534_869.pdf"
+ },
+ {
+  "id": 18,
+  "waktu": "2026-12-03 10:15:39",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0018.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_101539_659.pdf"
+ },
+ {
+  "id": 19,
+  "waktu": "2026-12-03 10:15:42",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0019.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_101542_220.pdf"
+ },
+ {
+  "id": 20,
+  "waktu": "2026-12-03 10:15:47",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0020.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_101547_622.pdf"
+ },
+ {
+  "id": 21,
+  "waktu": "2026-12-03 10:15:47",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0021.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_101547_921.pdf"
+ },
+ {
+  "id": 22,
+  "waktu": "2026-12-03 10:15:52",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0022.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_101552_930.pdf"
+ },
+ {
+  "id": 23,
+  "waktu": "2026-12-03 10:15:52",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0023.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_101552_932.pdf"
+ },
+ {
+  "id": 24,
+  "waktu": "2026-12-03 11:23:43",
+  "jenis": "Mobil",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0024.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_112343_621.pdf"
+ },
+ {
+  "id": 25,
+  "waktu": "2026-12-03 11:23:50",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0025.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_112350_032.pdf"
+ },
+ {
+  "id": 26,
+  "waktu": "2026-12-03 11:23:50",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0026.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_112350_524.pdf"
+ },
+ {
+  "id": 27,
+  "waktu": "2026-12-03 11:23:55",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0027.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_112355_113.pdf"
+ },
+ {
+  "id": 28,
+  "waktu": "2026-12-03 11:23:56",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0028.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112356_942.pdf"
+ },
+ {
+  "id": 29,
+  "waktu": "2026-12-03 11:23:59",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0029.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112359_924.pdf"
+ },
+ {
+  "id": 30,
+  "waktu": "2026-12-03 11:24:01",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0030.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_112401_233.pdf"
+ },
+ {
+  "id": 31,
+  "waktu": "2026-12-03 11:24:21",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0031.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112421_402.pdf"
+ },
+ {
+  "id": 32,
+  "waktu": "2026-12-03 11:24:26",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0032.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112426_477.pdf"
+ },
+ {
+  "id": 33,
+  "waktu": "2026-12-03 11:24:31",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0033.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112431_612.pdf"
+ },
+ {
+  "id": 34,
+  "waktu": "2026-12-03 11:24:36",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0034.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112436_758.pdf"
+ },
+ {
+  "id": 35,
+  "waktu": "2026-12-03 11:24:41",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0035.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112441_943.pdf"
+ },
+ {
+  "id": 36,
+  "waktu": "2026-12-03 11:24:47",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0036.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112447_270.pdf"
+ },
+ {
+  "id": 37,
+  "waktu": "2026-12-03 11:24:47",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0037.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112447_615.pdf"
+ },
+ {
+  "id": 38,
+  "waktu": "2026-12-03 11:24:47",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0038.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_112447_836.pdf"
+ },
+ {
+  "id": 39,
+  "waktu": "2026-12-03 11:24:50",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0039.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_112450_957.pdf"
+ },
+ {
+  "id": 40,
+  "waktu": "2026-12-03 11:24:52",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0040.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112452_427.pdf"
+ },
+ {
+  "id": 41,
+  "waktu": "2026-12-03 11:24:53",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0041.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_112453_128.pdf"
+ },
+ {
+  "id": 42,
+  "waktu": "2026-12-03 11:24:57",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0042.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112457_443.pdf"
+ },
+ {
+  "id": 43,
+  "waktu": "2026-12-03 11:24:58",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0043.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_112458_375.pdf"
+ },
+ {
+  "id": 44,
+  "waktu": "2026-12-03 11:24:58",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0044.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_112458_856.pdf"
+ },
+ {
+  "id": 45,
+  "waktu": "2026-12-03 11:25:02",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0045.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112502_498.pdf"
+ },
+ {
+  "id": 46,
+  "waktu": "2026-12-03 11:25:05",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0046.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112505_869.pdf"
+ },
+ {
+  "id": 47,
+  "waktu": "2026-12-03 11:25:07",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0047.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112507_502.pdf"
+ },
+ {
+  "id": 48,
+  "waktu": "2026-12-03 11:25:11",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0048.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112511_037.pdf"
+ },
+ {
+  "id": 49,
+  "waktu": "2026-12-03 11:25:12",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0049.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112512_532.pdf"
+ },
+ {
+  "id": 50,
+  "waktu": "2026-12-03 11:25:13",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0050.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112513_227.pdf"
+ },
+ {
+  "id": 51,
+  "waktu": "2026-12-03 11:25:16",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0051.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112516_133.pdf"
+ },
+ {
+  "id": 52,
+  "waktu": "2026-12-03 11:25:17",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0052.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_112517_167.pdf"
+ },
+ {
+  "id": 53,
+  "waktu": "2026-12-03 11:25:17",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0053.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112517_639.pdf"
+ },
+ {
+  "id": 54,
+  "waktu": "2026-12-03 11:25:21",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0054.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112521_203.pdf"
+ },
+ {
+  "id": 55,
+  "waktu": "2026-12-03 11:25:22",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0055.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_112522_376.pdf"
+ },
+ {
+  "id": 56,
+  "waktu": "2026-12-03 11:25:22",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0056.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112522_835.pdf"
+ },
+ {
+  "id": 57,
+  "waktu": "2026-12-03 11:25:26",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0057.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112526_376.pdf"
+ },
+ {
+  "id": 58,
+  "waktu": "2026-12-03 11:25:27",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0058.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112527_846.pdf"
+ },
+ {
+  "id": 59,
+  "waktu": "2026-12-03 11:25:31",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0059.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112531_559.pdf"
+ },
+ {
+  "id": 60,
+  "waktu": "2026-12-03 11:25:32",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0060.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_112532_377.pdf"
+ },
+ {
+  "id": 61,
+  "waktu": "2026-12-03 11:25:33",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0061.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112533_062.pdf"
+ },
+ {
+  "id": 62,
+  "waktu": "2026-12-03 11:25:36",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0062.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112536_625.pdf"
+ },
+ {
+  "id": 63,
+  "waktu": "2026-12-03 11:25:38",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0063.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112538_229.pdf"
+ },
+ {
+  "id": 64,
+  "waktu": "2026-12-03 11:25:38",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0064.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_112538_702.pdf"
+ },
+ {
+  "id": 65,
+  "waktu": "2026-12-03 11:25:41",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0065.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112541_800.pdf"
+ },
+ {
+  "id": 66,
+  "waktu": "2026-12-03 11:25:43",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0066.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112543_383.pdf"
+ },
+ {
+  "id": 67,
+  "waktu": "2026-12-03 11:25:46",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0067.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112546_917.pdf"
+ },
+ {
+  "id": 68,
+  "waktu": "2026-12-03 11:25:47",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0068.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_112547_696.pdf"
+ },
+ {
+  "id": 69,
+  "waktu": "2026-12-03 11:25:48",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0069.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112548_428.pdf"
+ },
+ {
+  "id": 70,
+  "waktu": "2026-12-03 11:25:51",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0070.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112551_923.pdf"
+ },
+ {
+  "id": 71,
+  "waktu": "2026-12-03 11:25:53",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0071.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112553_565.pdf"
+ },
+ {
+  "id": 72,
+  "waktu": "2026-12-03 11:25:57",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0072.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112557_125.pdf"
+ },
+ {
+  "id": 73,
+  "waktu": "2026-12-03 11:25:58",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0073.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112558_757.pdf"
+ },
+ {
+  "id": 74,
+  "waktu": "2026-12-03 11:26:00",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0074.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_112600_785.pdf"
+ },
+ {
+  "id": 75,
+  "waktu": "2026-12-03 11:26:02",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0075.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112602_303.pdf"
+ },
+ {
+  "id": 76,
+  "waktu": "2026-12-03 11:26:03",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0076.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112603_890.pdf"
+ },
+ {
+  "id": 77,
+  "waktu": "2026-12-03 11:26:07",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0077.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112607_443.pdf"
+ },
+ {
+  "id": 78,
+  "waktu": "2026-12-03 11:26:09",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0078.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112609_055.pdf"
+ },
+ {
+  "id": 79,
+  "waktu": "2026-12-03 11:26:13",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0079.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112613_339.pdf"
+ },
+ {
+  "id": 80,
+  "waktu": "2026-12-03 11:26:15",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0080.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112615_710.pdf"
+ },
+ {
+  "id": 81,
+  "waktu": "2026-12-03 11:26:18",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0081.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112618_393.pdf"
+ },
+ {
+  "id": 82,
+  "waktu": "2026-12-03 11:26:20",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0082.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112620_924.pdf"
+ },
+ {
+  "id": 83,
+  "waktu": "2026-12-03 11:26:23",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0083.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112623_407.pdf"
+ },
+ {
+  "id": 84,
+  "waktu": "2026-12-03 11:26:26",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0084.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112626_031.pdf"
+ },
+ {
+  "id": 85,
+  "waktu": "2026-12-03 11:26:28",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0085.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112628_588.pdf"
+ },
+ {
+  "id": 86,
+  "waktu": "2026-12-03 11:26:31",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0086.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112631_033.pdf"
+ },
+ {
+  "id": 87,
+  "waktu": "2026-12-03 11:26:33",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0087.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112633_685.pdf"
+ },
+ {
+  "id": 88,
+  "waktu": "2026-12-03 11:26:36",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0088.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112636_143.pdf"
+ },
+ {
+  "id": 89,
+  "waktu": "2026-12-03 11:26:38",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0089.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112638_894.pdf"
+ },
+ {
+  "id": 90,
+  "waktu": "2026-12-03 11:26:41",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0090.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112641_354.pdf"
+ },
+ {
+  "id": 91,
+  "waktu": "2026-12-03 11:26:44",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0091.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112644_012.pdf"
+ },
+ {
+  "id": 92,
+  "waktu": "2026-12-03 11:26:46",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0092.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112646_516.pdf"
+ },
+ {
+  "id": 93,
+  "waktu": "2026-12-03 11:26:49",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0093.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112649_186.pdf"
+ },
+ {
+  "id": 94,
+  "waktu": "2026-12-03 11:26:51",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0094.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112651_656.pdf"
+ },
+ {
+  "id": 95,
+  "waktu": "2026-12-03 11:26:54",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0095.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112654_521.pdf"
+ },
+ {
+  "id": 96,
+  "waktu": "2026-12-03 11:27:00",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0096.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112700_646.pdf"
+ },
+ {
+  "id": 97,
+  "waktu": "2026-12-03 11:27:06",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0097.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112706_023.pdf"
+ },
+ {
+  "id": 98,
+  "waktu": "2026-12-03 11:27:08",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0098.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_112708_673.pdf"
+ },
+ {
+  "id": 99,
+  "waktu": "2026-12-03 11:27:08",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0099.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112708_921.pdf"
+ },
+ {
+  "id": 100,
+  "waktu": "2026-12-03 11:27:11",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0100.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112711_142.pdf"
+ },
+ {
+  "id": 101,
+  "waktu": "2026-12-03 11:27:16",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0101.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112716_147.pdf"
+ },
+ {
+  "id": 102,
+  "waktu": "2026-12-03 11:27:21",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0102.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112721_347.pdf"
+ },
+ {
+  "id": 103,
+  "waktu": "2026-12-03 11:27:28",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0103.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112728_043.pdf"
+ },
+ {
+  "id": 104,
+  "waktu": "2026-12-03 11:27:33",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0104.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112733_156.pdf"
+ },
+ {
+  "id": 105,
+  "waktu": "2026-12-03 11:27:38",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0105.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112738_384.pdf"
+ },
+ {
+  "id": 106,
+  "waktu": "2026-12-03 11:27:48",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0106.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112748_215.pdf"
+ },
+ {
+  "id": 107,
+  "waktu": "2026-12-03 11:27:49",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0107.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112749_788.pdf"
+ },
+ {
+  "id": 108,
+  "waktu": "2026-12-03 11:27:54",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0108.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112754_798.pdf"
+ },
+ {
+  "id": 109,
+  "waktu": "2026-12-03 11:28:22",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0109.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112822_128.pdf"
+ },
+ {
+  "id": 110,
+  "waktu": "2026-12-03 11:28:26",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0110.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261203_112826_670.pdf"
+ },
+ {
+  "id": 111,
+  "waktu": "2026-12-03 11:28:27",
+  "jenis": "Motor",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0111.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_112827_002.pdf"
+ },
+ {
+  "id": 112,
+  "waktu": "2026-12-03 11:28:27",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0112.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261203_112827_451.pdf"
+ },
+ {
+  "id": 113,
+  "waktu": "2026-12-03 11:28:27",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0113.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_112827_705.pdf"
+ },
+ {
+  "id": 114,
+  "waktu": "2026-12-03 11:28:33",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0114.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_112833_104.pdf"
+ },
+ {
+  "id": 115,
+  "waktu": "2026-12-03 11:28:53",
+  "jenis": "Mobil",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0115.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_112853_638.pdf"
+ },
+ {
+  "id": 116,
+  "waktu": "2026-12-03 11:29:07",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0116.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_112907_470.pdf"
+ },
+ {
+  "id": 117,
+  "waktu": "2026-12-03 11:29:07",
+  "jenis": "Mobil",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0117.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_112907_913.pdf"
+ },
+ {
+  "id": 118,
+  "waktu": "2026-12-03 11:29:33",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0118.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_112933_938.pdf"
+ },
+ {
+  "id": 119,
+  "waktu": "2026-12-03 11:29:34",
+  "jenis": "Mobil",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0119.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261203_112934_416.pdf"
+ },
+ {
+  "id": 120,
+  "waktu": "2026-12-07 18:46:43",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0120.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_184643_264.pdf"
+ },
+ {
+  "id": 121,
+  "waktu": "2026-12-07 18:46:48",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0121.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_184648_286.pdf"
+ },
+ {
+  "id": 122,
+  "waktu": "2026-12-07 18:51:21",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0122.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261207_185121_225.pdf"
+ },
+ {
+  "id": 123,
+  "waktu": "2026-12-07 18:51:21",
+  "jenis": "Motor",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0123.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261207_185121_481.pdf"
+ },
+ {
+  "id": 124,
+  "waktu": "2026-12-07 18:51:26",
+  "jenis": "Motor",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0124.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261207_185126_686.pdf"
+ },
+ {
+  "id": 125,
+  "waktu": "2026-12-07 18:51:28",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0125.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185128_440.pdf"
+ },
+ {
+  "id": 126,
+  "waktu": "2026-12-07 18:51:33",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0126.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185133_459.pdf"
+ },
+ {
+  "id": 127,
+  "waktu": "2026-12-07 18:51:33",
+  "jenis": "Motor",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0127.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261207_185133_461.pdf"
+ },
+ {
+  "id": 128,
+  "waktu": "2026-12-07 18:51:38",
+  "jenis": "Motor",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0128.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261207_185138_550.pdf"
+ },
+ {
+  "id": 129,
+  "waktu": "2026-12-07 18:51:38",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0129.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261207_185138_880.pdf"
+ },
+ {
+  "id": 130,
+  "waktu": "2026-12-07 18:51:42",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0130.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185142_121.pdf"
+ },
+ {
+  "id": 131,
+  "waktu": "2026-12-07 18:51:43",
+  "jenis": "Motor",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0131.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261207_185143_614.pdf"
+ },
+ {
+  "id": 132,
+  "waktu": "2026-12-07 18:51:44",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0132.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261207_185144_080.pdf"
+ },
+ {
+  "id": 133,
+  "waktu": "2026-12-07 18:51:47",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0133.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185147_322.pdf"
+ },
+ {
+  "id": 134,
+  "waktu": "2026-12-07 18:51:48",
+  "jenis": "Motor",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0134.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261207_185148_642.pdf"
+ },
+ {
+  "id": 135,
+  "waktu": "2026-12-07 18:51:49",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0135.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185149_248.pdf"
+ },
+ {
+  "id": 136,
+  "waktu": "2026-12-07 18:51:50",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0136.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261207_185150_427.pdf"
+ },
+ {
+  "id": 137,
+  "waktu": "2026-12-07 18:51:52",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0137.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185152_526.pdf"
+ },
+ {
+  "id": 138,
+  "waktu": "2026-12-07 18:51:53",
+  "jenis": "Motor",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0138.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261207_185153_757.pdf"
+ },
+ {
+  "id": 139,
+  "waktu": "2026-12-07 18:51:54",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0139.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185154_253.pdf"
+ },
+ {
+  "id": 140,
+  "waktu": "2026-12-07 18:51:55",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0140.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261207_185155_524.pdf"
+ },
+ {
+  "id": 141,
+  "waktu": "2026-12-07 18:51:57",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0141.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185157_572.pdf"
+ },
+ {
+  "id": 142,
+  "waktu": "2026-12-07 18:51:59",
+  "jenis": "Motor",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0142.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261207_185159_020.pdf"
+ },
+ {
+  "id": 143,
+  "waktu": "2026-12-07 18:51:59",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0143.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185159_308.pdf"
+ },
+ {
+  "id": 144,
+  "waktu": "2026-12-07 18:52:00",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0144.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261207_185200_904.pdf"
+ },
+ {
+  "id": 145,
+  "waktu": "2026-12-07 18:52:02",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0145.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185202_614.pdf"
+ },
+ {
+  "id": 146,
+  "waktu": "2026-12-07 18:52:04",
+  "jenis": "Motor",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0146.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261207_185204_230.pdf"
+ },
+ {
+  "id": 147,
+  "waktu": "2026-12-07 18:52:18",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0147.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185218_024.pdf"
+ },
+ {
+  "id": 148,
+  "waktu": "2026-12-07 18:52:19",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0148.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185219_290.pdf"
+ },
+ {
+  "id": 149,
+  "waktu": "2026-12-07 18:52:19",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0149.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185219_761.pdf"
+ },
+ {
+  "id": 150,
+  "waktu": "2026-12-07 18:52:23",
+  "jenis": "Motor",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0150.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261207_185223_635.pdf"
+ },
+ {
+  "id": 151,
+  "waktu": "2026-12-07 18:52:23",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0151.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185223_900.pdf"
+ },
+ {
+  "id": 152,
+  "waktu": "2026-12-07 18:52:24",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0152.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261207_185224_146.pdf"
+ },
+ {
+  "id": 153,
+  "waktu": "2026-12-07 18:52:26",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0153.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185226_775.pdf"
+ },
+ {
+  "id": 154,
+  "waktu": "2026-12-07 18:52:28",
+  "jenis": "Motor",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0154.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261207_185228_832.pdf"
+ },
+ {
+  "id": 155,
+  "waktu": "2026-12-07 18:52:29",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0155.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185229_251.pdf"
+ },
+ {
+  "id": 156,
+  "waktu": "2026-12-07 18:52:29",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0156.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261207_185229_253.pdf"
+ },
+ {
+  "id": 157,
+  "waktu": "2026-12-07 18:52:31",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0157.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185231_918.pdf"
+ },
+ {
+  "id": 158,
+  "waktu": "2026-12-07 18:52:33",
+  "jenis": "Motor",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0158.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261207_185233_908.pdf"
+ },
+ {
+  "id": 159,
+  "waktu": "2026-12-07 18:52:34",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0159.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261207_185234_454.pdf"
+ },
+ {
+  "id": 160,
+  "waktu": "2026-12-07 18:52:34",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0160.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185234_457.pdf"
+ },
+ {
+  "id": 161,
+  "waktu": "2026-12-07 18:52:37",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0161.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185237_112.pdf"
+ },
+ {
+  "id": 162,
+  "waktu": "2026-12-07 18:52:39",
+  "jenis": "Motor",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0162.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261207_185239_374.pdf"
+ },
+ {
+  "id": 163,
+  "waktu": "2026-12-07 18:52:39",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0163.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261207_185239_638.pdf"
+ },
+ {
+  "id": 164,
+  "waktu": "2026-12-07 18:52:39",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0164.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185239_641.pdf"
+ },
+ {
+  "id": 165,
+  "waktu": "2026-12-07 18:52:42",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0165.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185242_215.pdf"
+ },
+ {
+  "id": 166,
+  "waktu": "2026-12-07 18:52:44",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0166.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261207_185244_640.pdf"
+ },
+ {
+  "id": 167,
+  "waktu": "2026-12-07 18:52:45",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0167.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185245_378.pdf"
+ },
+ {
+  "id": 168,
+  "waktu": "2026-12-07 18:52:45",
+  "jenis": "Mobil",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0168.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261207_185245_626.pdf"
+ },
+ {
+  "id": 169,
+  "waktu": "2026-12-07 18:52:45",
+  "jenis": "Motor",
+  "lajur": "Jalur 1 Mobil Kiri",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0169.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261207_185245_629.pdf"
+ },
+ {
+  "id": 170,
+  "waktu": "2026-12-07 18:52:47",
+  "jenis": "Sepeda",
+  "lajur": "Jalur 2 Mobil Tengah",
+  "seharusnya": "Mobil",
+  "foto": "/static/bukti/0170.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Sepeda_20261207_185247_294.pdf"
+ },
+ {
+  "id": 171,
+  "waktu": "2026-12-07 18:52:49",
+  "jenis": "Mobil",
+  "lajur": "Jalur 3 Motor",
+  "seharusnya": "Motor",
+  "foto": "/static/bukti/0171.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261207_185249_820.pdf"
+ },
+ {
+  "id": 172,
+  "waktu": "2026-12-07 18:52:57",
+  "jenis": "Mobil",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0172.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261207_185257_075.pdf"
+ },
+ {
+  "id": 173,
+  "waktu": "2026-12-07 18:53:02",
+  "jenis": "Mobil",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0173.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Mobil_20261207_185302_894.pdf"
+ },
+ {
+  "id": 174,
+  "waktu": "2026-12-07 18:53:13",
+  "jenis": "Motor",
+  "lajur": "Jalur 4 Sepeda Hijau",
+  "seharusnya": "Sepeda",
+  "foto": "/static/bukti/0174.jpg",
+  "pdf": "C:\\Pak Yogi\\Pak yogi\\Baru lagi\\Web\\bukti_pelanggaran\\Pelanggaran_Motor_20261207_185313_997.pdf"
+ }
+]

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMART E-TILANG</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen">
+
+<!-- HEADER -->
+<header class="bg-[#0F172A] text-white px-5 py-3 flex flex-wrap items-center gap-4 justify-between shadow-lg">
+  <div>
+    <h1 class="text-xl font-bold tracking-wide">SMART E-TILANG <span class="font-normal text-slate-300">— Real-Time Lane Violation Detection</span></h1>
+  </div>
+  <div class="flex items-center gap-5">
+    <div id="statusKamera" class="flex items-center gap-2 text-sm">
+      <span class="relative flex h-3 w-3"><span id="pingDot" class="hidden animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span><span id="dot" class="relative inline-flex rounded-full h-3 w-3 bg-red-500"></span></span>
+      <span id="statusTeks">Disconnected</span>
+    </div>
+    <div id="jam" class="font-mono text-lg tabular-nums">--:--:--</div>
+    <button onclick="bukaKal()" class="bg-emerald-500 hover:bg-emerald-600 px-4 py-2 rounded-lg text-sm font-semibold">Kalibrasi 4 Lajur</button>
+  </div>
+</header>
+
+<main class="p-4 max-w-[1700px] mx-auto">
+  <div class="grid grid-cols-1 lg:grid-cols-[65%_35%] gap-4">
+
+    <!-- KIRI: VIDEO -->
+    <section class="bg-white rounded-xl shadow p-4">
+      <div class="flex items-center justify-between mb-2">
+        <h2 class="font-semibold text-[#0F172A]">Live Camera Feed &amp; Zona Pengawasan</h2>
+        <span id="fps" class="text-xs text-slate-500">0 FPS</span>
+      </div>
+      <div class="bg-[#0F172A] rounded-lg overflow-hidden aspect-video flex items-center justify-center">
+        <img src="/video_feed" alt="Live feed" class="w-full h-full object-contain">
+      </div>
+      <div class="flex flex-wrap items-center gap-4 mt-3">
+        <button id="btnMon" onclick="toggleMon()" class="px-5 py-2 rounded-lg text-white font-semibold bg-emerald-500 hover:bg-emerald-600">Start Monitoring</button>
+        <label class="flex items-center gap-2 text-sm">Confidence
+          <input id="conf" type="range" min="0.10" max="0.90" step="0.05" value="0.50" class="accent-emerald-500" oninput="setConf(this.value)">
+          <span id="confVal" class="font-mono w-10">0.50</span>
+        </label>
+        <label class="flex items-center gap-2 text-sm"><input id="beepChk" type="checkbox" class="accent-emerald-500"> Suara beep</label>
+      </div>
+      <div class="flex flex-wrap items-center gap-2 mt-3">
+        <span class="text-sm font-semibold text-[#0F172A]">Kamera</span>
+        <input id="srcInput" type="text" placeholder="IP HP (192.168.0.191) atau nomor kamera (0/1)" class="border rounded-lg px-3 py-2 text-sm flex-1 min-w-[220px]" onkeydown="if(event.key==='Enter')hubungkan()">
+        <button onclick="hubungkan()" class="px-4 py-2 rounded-lg bg-[#0F172A] hover:bg-slate-700 text-white text-sm font-semibold">Hubungkan Kamera</button>
+        <span id="srcPesan" class="text-xs text-slate-500 w-full"></span>
+      </div>
+      <div class="flex flex-wrap gap-3 mt-3 text-xs">
+        <span class="px-2 py-1 rounded bg-blue-100 text-blue-700">Lajur 1 &amp; 2: Mobil</span>
+        <span class="px-2 py-1 rounded bg-amber-100 text-amber-700">Lajur 3: Motor</span>
+        <span class="px-2 py-1 rounded bg-emerald-100 text-emerald-700">Lajur 4: Sepeda</span>
+        <span class="px-2 py-1 rounded bg-red-100 text-red-700">Kotak merah = pelanggaran</span>
+      </div>
+    </section>
+
+    <!-- KANAN: KPI + ALERT -->
+    <section class="flex flex-col gap-4">
+      <div class="grid grid-cols-2 gap-3">
+        <div class="bg-white rounded-xl shadow p-4 border-l-4 border-[#0F172A]"><p class="text-xs text-slate-500">Total Kendaraan Terdeteksi</p><p id="kTotal" class="text-3xl font-bold text-[#0F172A]">0</p></div>
+        <div class="bg-white rounded-xl shadow p-4 border-l-4 border-red-500"><p class="text-xs text-slate-500">Total Pelanggaran</p><p id="kPel" class="text-3xl font-bold text-red-500">0</p></div>
+        <div class="bg-white rounded-xl shadow p-4 border-l-4 border-blue-500"><p class="text-xs text-slate-500">Pelanggaran Mobil</p><p id="kMobil" class="text-3xl font-bold text-blue-600">0</p></div>
+        <div class="bg-white rounded-xl shadow p-4 border-l-4 border-amber-500"><p class="text-xs text-slate-500">Pelanggaran Motor/Sepeda</p><p id="kMs" class="text-3xl font-bold text-amber-600">0</p></div>
+      </div>
+      <div id="banner" class="rounded-xl shadow p-5 bg-emerald-500 text-white">
+        <p class="text-xs uppercase tracking-wider opacity-80">Status Pengawasan</p>
+        <p id="bannerTeks" class="text-lg font-bold mt-1">Monitoring belum dimulai</p>
+      </div>
+      <div class="bg-white rounded-xl shadow p-4 text-sm text-slate-600 flex-1">
+        <p class="font-semibold text-[#0F172A] mb-1">Aturan Lajur</p>
+        <p>Pelanggaran dicatat jika titik bawah-tengah kotak kendaraan berada di lajur yang bukan peruntukannya. Satu kendaraan di lajur yang sama dicatat ulang minimal setelah 5 detik.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- BAWAH: TABEL -->
+  <section class="bg-white rounded-xl shadow p-4 mt-4">
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+      <h2 class="font-semibold text-[#0F172A]">Log Pelanggaran</h2>
+      <div class="flex flex-wrap items-center gap-2" id="filters"></div>
+      <button onclick="exportSemua()" class="bg-[#0F172A] hover:bg-slate-700 text-white px-4 py-2 rounded-lg text-sm font-semibold">Export Semua Laporan (PDF)</button>
+    </div>
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead class="bg-slate-100 text-slate-600 text-left">
+          <tr><th class="p-2">No</th><th class="p-2">Waktu Kejadian</th><th class="p-2">Jenis</th><th class="p-2">Lajur Dilanggar</th><th class="p-2">Bukti</th><th class="p-2">Aksi</th></tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<!-- MODAL DETAIL -->
+<div id="modalDetail" class="hidden fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4" onclick="if(event.target===this)this.classList.add('hidden')">
+  <div class="bg-white rounded-xl max-w-3xl w-full p-5 max-h-[90vh] overflow-auto">
+    <div class="flex justify-between mb-3"><h3 class="font-bold text-lg text-[#0F172A]">Detail Pelanggaran</h3><button onclick="document.getElementById('modalDetail').classList.add('hidden')" class="text-2xl leading-none">&times;</button></div>
+    <div id="detailIsi"></div>
+  </div>
+</div>
+
+<!-- MODAL KALIBRASI -->
+<div id="modalKal" class="hidden fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4">
+  <div class="bg-white rounded-xl max-w-5xl w-full p-5 max-h-[95vh] overflow-auto">
+    <div class="flex justify-between mb-2"><h3 class="font-bold text-lg text-[#0F172A]">Kalibrasi 4 Lajur</h3><button onclick="tutupKal()" class="text-2xl leading-none">&times;</button></div>
+    <p class="text-sm text-slate-600 mb-2">Pilih lajur, lalu klik titik-titik sudut lajur pada gambar (minimal 3 titik, urut mengelilingi area). Klik "Ulang lajur" untuk menghapus titik lajur terpilih.</p>
+    <div class="flex flex-wrap gap-2 mb-2" id="tabLajur"></div>
+    <canvas id="kanvas" class="w-full rounded-lg border cursor-crosshair bg-slate-200"></canvas>
+    <div class="flex gap-2 mt-3">
+      <button onclick="ulangLajur()" class="px-4 py-2 rounded-lg bg-slate-200 text-sm font-semibold">Ulang lajur</button>
+      <button onclick="simpanKal()" class="px-4 py-2 rounded-lg bg-emerald-500 text-white text-sm font-semibold">Simpan</button>
+      <span id="kalPesan" class="text-sm self-center"></span>
+    </div>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let srcInit = false;
+let semua = [], filter = "Semua", lastId = null, running = false, kunciTabel = "", bannerTimer = null;
+const BADGE = {Mobil: "bg-blue-100 text-blue-700", Motor: "bg-amber-100 text-amber-700", Sepeda: "bg-emerald-100 text-emerald-700"};
+
+setInterval(() => $("jam").textContent = new Date().toLocaleTimeString("id-ID", {hour12: false}), 1000);
+
+function beep() {
+  if (!$("beepChk").checked) return;
+  try {
+    const a = new (window.AudioContext || window.webkitAudioContext)(), o = a.createOscillator(), g = a.createGain();
+    o.type = "square"; o.frequency.value = 880; g.gain.value = 0.15; o.connect(g); g.connect(a.destination);
+    o.start(); o.stop(a.currentTime + 0.25);
+  } catch (e) {}
+}
+
+function setStatus(on) {
+  $("dot").className = "relative inline-flex rounded-full h-3 w-3 " + (on ? "bg-emerald-400" : "bg-red-500");
+  $("pingDot").classList.toggle("hidden", !on);
+  $("statusTeks").textContent = on ? "DroidCam Connected" : "Disconnected";
+}
+
+function setBanner(merah, teks) {
+  $("banner").className = "rounded-xl shadow p-5 text-white " + (merah ? "bg-red-500 animate-pulse" : "bg-emerald-500");
+  $("bannerTeks").textContent = teks;
+}
+
+function renderMon() {
+  const b = $("btnMon");
+  b.textContent = running ? "Stop Monitoring" : "Start Monitoring";
+  b.className = "px-5 py-2 rounded-lg text-white font-semibold " + (running ? "bg-red-500 hover:bg-red-600" : "bg-emerald-500 hover:bg-emerald-600");
+}
+
+async function poll() {
+  try {
+    const r = await (await fetch("/api/pelanggaran")).json();
+    semua = r.data; running = r.status.running;
+    setStatus(r.status.connected); renderMon();
+    if (!srcInit && r.status.sumber) { $("srcInput").value = r.status.sumber; srcInit = true; }
+    $("srcPesan").textContent = (r.status.connected ? "Tersambung ke: " : "Belum ada gambar dari: ") + r.status.sumber;
+    $("fps").textContent = r.status.fps + " FPS";
+    $("kTotal").textContent = r.stats.total_kendaraan; $("kPel").textContent = r.stats.total_pelanggaran;
+    $("kMobil").textContent = r.stats.pel_mobil; $("kMs").textContent = r.stats.pel_motor_sepeda;
+    const idTerbaru = semua.length ? semua[0].id : 0;
+    if (lastId === null) {
+      lastId = idTerbaru;
+      setBanner(false, running ? "Monitoring aktif - semua tertib" : "Monitoring belum dimulai");
+    } else if (idTerbaru > lastId) {
+      const v = semua[0]; lastId = idTerbaru;
+      setBanner(true, `PELANGGARAN BARU: ${v.jenis} di ${v.lajur}`); beep();
+      clearTimeout(bannerTimer);
+      bannerTimer = setTimeout(() => setBanner(false, running ? "Monitoring aktif - semua tertib" : "Monitoring belum dimulai"), 6000);
+    } else if (!bannerTimer) {
+      setBanner(false, running ? "Monitoring aktif - semua tertib" : "Monitoring belum dimulai");
+    }
+    renderTabel();
+  } catch (e) { setStatus(false); }
+}
+
+function renderFilter() {
+  $("filters").innerHTML = ["Semua", "Mobil", "Motor", "Sepeda"].map(f =>
+    `<button onclick="setFilter('${f}')" class="px-3 py-1 rounded-full text-sm border ${f === filter ? 'bg-[#0F172A] text-white border-[#0F172A]' : 'bg-white text-slate-600'}">${f}</button>`).join("");
+}
+function setFilter(f) { filter = f; kunciTabel = ""; renderFilter(); renderTabel(); }
+
+function renderTabel() {
+  const data = semua.filter(v => filter === "Semua" || v.jenis === filter);
+  const kunci = filter + ":" + data.length + ":" + (data[0] ? data[0].id : 0);
+  if (kunci === kunciTabel) return;
+  kunciTabel = kunci;
+  $("tbody").innerHTML = data.length ? data.map(v => `
+    <tr class="border-b hover:bg-slate-50">
+      <td class="p-2 font-mono">${v.id}</td>
+      <td class="p-2">${v.waktu}</td>
+      <td class="p-2"><span class="px-2 py-1 rounded-full text-xs font-semibold ${BADGE[v.jenis]}">${v.jenis}</span></td>
+      <td class="p-2">${v.lajur}</td>
+      <td class="p-2"><img src="${v.foto}" class="h-14 rounded border cursor-pointer" onclick="detail(${v.id})"></td>
+      <td class="p-2 whitespace-nowrap">
+        <a href="/pdf/${v.id}" class="px-3 py-1 rounded bg-red-500 text-white text-xs font-semibold">Unduh PDF</a>
+        <button onclick="detail(${v.id})" class="px-3 py-1 rounded bg-slate-200 text-xs font-semibold">Lihat Detail</button>
+      </td>
+    </tr>`).join("") : `<tr><td colspan="6" class="p-6 text-center text-slate-400">Belum ada pelanggaran tercatat</td></tr>`;
+}
+
+function detail(id) {
+  const v = semua.find(x => x.id === id); if (!v) return;
+  $("detailIsi").innerHTML = `
+    <img src="${v.foto}" class="w-full rounded-lg border mb-3">
+    <div class="grid grid-cols-2 gap-2 text-sm">
+      <div><b>No. Laporan:</b> ${String(v.id).padStart(4, "0")}</div><div><b>Waktu:</b> ${v.waktu}</div>
+      <div><b>Jenis:</b> ${v.jenis}</div><div><b>Lajur dilanggar:</b> ${v.lajur}</div>
+      <div><b>Lajur seharusnya:</b> ${v.seharusnya}</div><div><b>Confidence:</b> ${v.conf}</div>
+    </div>
+    <a href="/pdf/${v.id}" class="inline-block mt-4 px-4 py-2 rounded-lg bg-red-500 text-white text-sm font-semibold">Unduh PDF</a>`;
+  $("modalDetail").classList.remove("hidden");
+}
+
+async function hubungkan() {
+  const v = $("srcInput").value.trim(); if (!v) { $("srcPesan").textContent = "Isi IP HP atau nomor kamera dulu."; return; }
+  $("srcPesan").textContent = "Menghubungkan... (bisa sampai 10-30 detik jika IP salah)";
+  const r = await fetch("/api/kamera", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({sumber: v})});
+  const d = await r.json();
+  if (!d.ok) $("srcPesan").textContent = d.error || "Gagal";
+  else $("srcInput").value = d.sumber;
+}
+
+function exportSemua() { location.href = "/pdf_semua?jenis=" + encodeURIComponent(filter); }
+
+async function toggleMon() {
+  await fetch("/api/kontrol", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({running: !running})});
+  poll();
+}
+function setConf(v) {
+  $("confVal").textContent = Number(v).toFixed(2);
+  fetch("/api/kontrol", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({conf: Number(v)})});
+}
+
+/* ---------- Kalibrasi ---------- */
+const WARNA = {car: "#3B82F6", motorcycle: "#F59E0B", bicycle: "#10B981"};
+let kal = {lajur: [], aktif: 0, img: null};
+
+async function bukaKal() {
+  kal.lajur = (await (await fetch("/api/lajur")).json()).lajur; kal.aktif = 0; $("kalPesan").textContent = "";
+  kal.img = new Image();
+  kal.img.onload = () => { const c = $("kanvas"); c.width = kal.img.naturalWidth; c.height = kal.img.naturalHeight; gambarKal(); };
+  kal.img.src = "/snapshot.jpg?t=" + Date.now();
+  $("modalKal").classList.remove("hidden"); renderTab();
+}
+function tutupKal() { $("modalKal").classList.add("hidden"); }
+function renderTab() {
+  $("tabLajur").innerHTML = kal.lajur.map((l, i) =>
+    `<button onclick="kal.aktif=${i};renderTab();gambarKal()" class="px-3 py-1 rounded-lg text-sm font-semibold border ${i === kal.aktif ? 'text-white' : 'bg-white'}" style="${i === kal.aktif ? 'background:' + WARNA[l.izin] : 'border-color:' + WARNA[l.izin]}">${l.nama} (${l.poligon.length} titik)</button>`).join("");
+}
+function gambarKal() {
+  const c = $("kanvas"), x = c.getContext("2d"); x.drawImage(kal.img, 0, 0, c.width, c.height);
+  kal.lajur.forEach((l, i) => {
+    const p = l.poligon.map(t => [t[0] * c.width, t[1] * c.height]); if (!p.length) return;
+    x.strokeStyle = x.fillStyle = WARNA[l.izin]; x.lineWidth = i === kal.aktif ? 4 : 2;
+    x.beginPath(); p.forEach((t, k) => k ? x.lineTo(t[0], t[1]) : x.moveTo(t[0], t[1]));
+    if (p.length >= 3) x.closePath();
+    x.stroke(); if (p.length >= 3) { x.globalAlpha = 0.2; x.fill(); x.globalAlpha = 1; }
+    p.forEach(t => { x.beginPath(); x.arc(t[0], t[1], 6, 0, 7); x.fill(); });
+  });
+}
+$("kanvas").addEventListener("click", e => {
+  const r = e.target.getBoundingClientRect();
+  kal.lajur[kal.aktif].poligon.push([(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]);
+  renderTab(); gambarKal();
+});
+function ulangLajur() { kal.lajur[kal.aktif].poligon = []; renderTab(); gambarKal(); }
+async function simpanKal() {
+  const r = await fetch("/api/lajur", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({lajur: kal.lajur})});
+  const d = await r.json();
+  $("kalPesan").textContent = d.ok ? "Tersimpan." : (d.error || "Gagal menyimpan");
+  $("kalPesan").className = "text-sm self-center " + (d.ok ? "text-emerald-600" : "text-red-600");
+  if (d.ok) setTimeout(tutupKal, 800);
+}
+
+renderFilter(); renderTabel(); poll(); setInterval(poll, 2000);
+</script>
+</body>
+</html>
